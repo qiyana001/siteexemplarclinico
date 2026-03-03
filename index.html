@@ -1,0 +1,113 @@
+<!DOCTYPE HTML>
+<html lang="pt-br">
+	<head>
+		<title>NeuralSync | Clinical Intelligence & Health</title>
+		<meta charset="utf-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no" />
+		<style>
+			:root {
+				--primary: #00b4d8;
+				--secondary: #023e8a;
+				--bg-light: #fdfdfd;
+				--text-main: #333;
+				--text-soft: #666;
+			}
+
+			body { font-family: 'Inter', sans-serif; margin: 0; background: var(--bg-light); color: var(--text-main); line-height: 1.6; }
+			
+			header { background: #fff; padding: 1rem 5%; display: flex; justify-content: space-between; align-items: center; box-shadow: 0 2px 15px rgba(0,0,0,0.05); position: sticky; top: 0; z-index: 1000; }
+			.logo { font-weight: 900; color: var(--primary); font-size: 1.4rem; text-decoration: none; }
+
+			#hero { 
+				padding: 8rem 5%; text-align: left; 
+				background: linear-gradient(90deg, rgba(255,255,255,0.9) 30%, rgba(255,255,255,0.1) 100%), 
+							url('https://images.unsplash.com/photo-1516549655169-df83a0774514?auto=format&fit=crop&w=1920&q=80');
+				background-size: cover; background-position: center;
+			}
+			#hero h1 { font-size: 3.5rem; color: var(--secondary); margin-bottom: 1rem; line-height: 1.1; }
+			#hero p { font-size: 1.2rem; max-width: 600px; color: var(--text-soft); }
+
+			.section-padding { padding: 5rem 5%; }
+			.grid-3 { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 2rem; }
+
+			/* Cards de Diferenciais */
+			.card-feature { background: #fff; padding: 2rem; border-radius: 12px; box-shadow: 0 5px 20px rgba(0,0,0,0.03); border-bottom: 4px solid var(--primary); }
+			.card-feature h3 { color: var(--secondary); margin-top: 0; }
+
+			/* Seção de Especialidades */
+			.specialties-list { display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; list-style: none; padding: 0; }
+			.specialties-list li::before { content: "✓"; color: var(--primary); font-weight: bold; margin-right: 10px; }
+
+			.cta-block { background: var(--secondary); color: #fff; padding: 4rem 5%; text-align: center; border-radius: 20px; margin: 2rem 5%; }
+			.btn-zap { background: #25d366; color: #fff; padding: 1rem 2.5rem; border-radius: 50px; text-decoration: none; font-weight: bold; font-size: 1.1rem; display: inline-block; transition: 0.3s; }
+			.btn-zap:hover { transform: scale(1.05); box-shadow: 0 5px 15px rgba(37,211,102,0.4); }
+
+			footer { text-align: center; padding: 3rem; border-top: 1px solid #eee; color: #aaa; font-size: 0.9rem; }
+		</style>
+	</head>
+	<body>
+
+		<header>
+			<a href="#" class="logo">NEURALSYNC <span style="font-weight: 300; color: #555;">HEALTH</span></a>
+			<nav><a href="#contato" class="btn-zap" style="padding: 0.6rem 1.5rem; font-size: 0.9rem;">Agendar Agora</a></nav>
+		</header>
+
+		<section id="hero">
+			<h1>Medicina de <br/><span style="color: var(--primary);">Precisão Digital</span></h1>
+			<p>A NeuralSync Health implementa infraestruturas de alto desempenho para clínicas que buscam excelência no atendimento e segurança máxima de dados.</p>
+			<br/>
+			<a href="#contato" class="btn-zap">Falar com a Central</a>
+		</section>
+
+		<section class="section-padding">
+			<h2 style="color: var(--secondary); text-align: center; margin-bottom: 3rem;">Por que somos a escolha de Clínicas Premium?</h2>
+			<div class="grid-3">
+				<div class="card-feature">
+					<h3>Agendamento via IA</h3>
+					<p>Nosso sistema utiliza redes neurais para otimização de agenda e confirmação automática, reduzindo as faltas em até 40%.</p>
+				</div>
+				<div class="card-feature">
+					<h3>Infraestrutura GitHub</h3>
+					<p>Site hospedado em arquitetura GitHub Enterprise com SSL de 256 bits, garantindo que sua presença online seja blindada.</p>
+				</div>
+				<div class="card-feature">
+					<h3>SEO de Alta Conversão</h3>
+					<p>Código limpo e otimizado para que sua clínica apareça no topo das buscas orgânicas do Google.</p>
+				</div>
+			</div>
+		</section>
+
+		<section class="section-padding" style="background: #fff;">
+			<div style="display: flex; flex-wrap: wrap; gap: 4rem; align-items: center;">
+				<div style="flex: 1; min-width: 300px;">
+					<h2 style="color: var(--secondary);">Nossas Especialidades Integradas</h2>
+					<p>Oferecemos uma estrutura técnica completa para diversas áreas da medicina, focada na experiência fluida do paciente.</p>
+					<ul class="specialties-list">
+						<li>Cardiologia de Precisão</li>
+						<li>Neurologia Avançada</li>
+						<li>Pediatria Tecnológica</li>
+						<li>Check-up Executivo</li>
+						<li>Dermatologia Estética</li>
+						<li>Medicina Esportiva</li>
+					</ul>
+				</div>
+				<div style="flex: 1; min-width: 300px; background: #f0f9ff; padding: 2rem; border-radius: 15px;">
+					<h3 style="color: var(--primary);">Prontuário Digital Blindado</h3>
+					<p style="font-size: 0.9rem;">Diferente de sistemas comuns, utilizamos protocolos de segurança de dados hospitalares. Sua clínica em total conformidade com a LGPD e o sigilo médico.</p>
+				</div>
+			</div>
+		</section>
+
+		<div class="cta-block" id="contato">
+			<h2>Pronto para elevar o nível da sua clínica?</h2>
+			<p>Inicie sua implementação digital hoje mesmo com suporte técnico prioritário.</p>
+			<br/>
+			<a href="https://wa.me/55SEU_NUMERO" class="btn-zap">AGENDE UMA DEMONSTRAÇÃO</a>
+		</div>
+
+		<footer>
+			<p>&copy; 2026 NeuralSync Health Systems | Core Infrastructure: GitHub Enterprise.</p>
+		</footer>
+
+	</body>
+</html>
